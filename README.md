@@ -1,4 +1,4 @@
-# CS-330-Comp-Graphic-and-Visualizatioin
+# CS-330-Comp-Graphic-and-Visualization
 
 # Approaching Designing Software
 When learning and observing through this course, I now approach software designing by breaking down the required features into smaller, manageable components and focusing on making the code with clarity, modularity, and purpose. The experince with this project has allowed me to design systems where each part has a clear responsibility. I developed new design skills such as structuring a 3D scene into reusable functions, organizing transformations constently, and planning how objects, textures, and lighting would behave before writing code. When designing, I follow an iterative cyclce where I create a 2D snapshot, inputting a first version, testing it visually, and refining the design based on what I saw in the rendered scene. The tactics I use such as modular planning, incremental refinement, and visual validation are the strategies I can apply in my future job in software engineering. 
